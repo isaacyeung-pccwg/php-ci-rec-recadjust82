@@ -1,0 +1,20 @@
+{
+  "name": "vendor_name/cost-item",
+  "description": "description",
+  "minimum-stability": "stable",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "small",
+      "email": "email@example.com"
+    }
+  ],
+  "require": {
+    "php": "8.2.12",
+    "google/cloud-pubsub": "^1.30",
+    "spatie/async": "^1.5",
+    "guzzlehttp/guzzle": "^7.0",
+    "voku/anti-xss": "^4.1.42",
+    "predis/predis": "^3.2"
+  }
+}

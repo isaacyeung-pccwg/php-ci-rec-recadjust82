@@ -1,0 +1,14 @@
+table#resultTable {
+	border-collapse: separate;
+	border-spacing: 1px;
+	padding: 0;
+}
+
+table#resultTable th, table#resultTable td {
+	font-family: Arial;
+	font-size: 9pt;
+}
+
+table#resultTable th {
+	white-space: nowrap;
+}

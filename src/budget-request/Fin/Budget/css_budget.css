@@ -1,0 +1,121 @@
+body { margin-left: 0px; margin-top: 0px; }
+table{ padding:0px; }
+#maindata tr { height:18px; }
+.ReadOnlyInput{ background-color:#cfcfcf;  }
+.inputDateYear { width:55px; }
+.inputDateMonth{ width:50px; }
+.inputDateDay{ width:50px; }
+.ContentOuterDiv { border: #afafaf 2px solid; width: 930px; margin-top:5px; overflow: hidden;}
+.ContentOuterDiv2 { border: #ff0000 2px solid; width: 930px; margin-top:5px; }
+.ListHeader { width:100%; height:30px; padding:0px;  }
+.ListHeader table { border-bottom: #afafaf 1px solid; padding-bottom: 0px; padding-left: 0px; width: 100%; padding-right: 0px; height: 28px; padding-top: 0px; }
+.ListContent { width:100%; height: 180px; overflow: scroll; }
+.tableLevel  { background-color: #afafaf;}
+.tableLevel th {  padding-left:0px; text-indent:0px; text-align:center; }
+.tableLevel td { height:30px; background-color: #e0e0e0; cursor:pointer; }
+.tableLevel input { margin-left:2px; margin-right:2px; }
+#DataTableLevel2Header th { height:32px; border-left:solid 1px #dfdfef; border-top:solid 1px #dfdfef; }
+#DataTableLevel2 td { border-left:solid 1px #efefef;  }
+
+.column_LineNum{ width:30px; padding-left:1px; text-align:center; font-weight:bold;}
+.column_BudgetType{ width:100px; padding-left:1px; }
+.column_VendorName{ width:200px; padding-left:1px; }
+/*.column_VendorCode{display:none;}*/
+.column_CostTypeDesc{ width:120px; padding-left:1px; }
+.column_CostCatDesc{ width:120px; padding-left:1px; }
+.column_CostSubcatDesc{ width:120px; padding-left:1px; }
+.column_NomenclateDesc{ width:100px; padding-left:1px; }
+.column_SRNum{ width:160px; padding-left:1px; }
+.column_ProductCode{ width:160px; padding-left:1px; }
+.column_UniversalServiceNumber{ width:160px; padding-left:1px; }
+.column_Description{ width:150px; padding-left:1px; }
+.column_CCCDesc{ width:120px; padding-left:1px; }
+.column_SignedCoDesc{ width:130px; padding-left:1px; }
+.column_FromAddress1{ width:130px; padding-left:1px; }
+.column_FromAddress2{ width:130px; padding-left:1px; }
+.column_FromAddress3{ width:130px; padding-left:1px; }
+.column_FromCountryDesc{ width:120px; padding-left:1px; }
+.column_FromCityDesc{ width:120px; padding-left:1px; }
+.column_ToAddress1{ width:130px; padding-left:1px; }
+.column_ToAddress2{ width:130px; padding-left:1px; }
+.column_ToAddress3{ width:130px; padding-left:1px; }
+.column_ToCountryDesc{ width:120px; padding-left:1px; }
+.column_ToCityDesc{ width:120px; padding-left:1px; }
+.column_CurrencyDesc{ width:140px; padding-left:1px; }
+.column_Quantity{ width:60px; padding-left:1px; }
+.column_ContractPeriod{ width:100px; padding-left:1px; }
+.column_ContractStart{ width:90px; padding-left:1px; }
+.column_ContractEnd{ width:90px; padding-left:1px; }
+.column_OrderTypeDesc{ width:90px; padding-left:1px; }
+.column_PrevCostItemID{ width:100px; padding-left:1px; }
+.column_UnitCost{ width:90px; padding-left:1px; }
+.column_UOMDesc{ width:50px; padding-left:1px; }
+.column_TotalCost{ width:100px; padding-left:1px; }
+.column_TotalCostUSD{ width:100px; padding-left:1px; }
+.column_CostSavingDesc{ width:100px; padding-left:1px; }
+.column_ItemCreateUser{ width:130px; padding-left:1px; }
+.column_ItemCreateDate{ width:130px; padding-left:1px; }
+.column_ItemLastUpdUser{ width:130px; padding-left:1px; }
+.column_ItemLastUpdDate{ width:130px; padding-left:1px; }
+.column_Hidden{display:none;}
+
+
+
+
+#EventLogListTable { background-color:#afafaf;  width:930px; }
+#EventLogEditTable { margin-top:8px; }
+#EventLogEditTable td { padding:5px; height:34px; }PageButtonArea
+#InvEventLogListTable { background-color:#afafaf; }
+#InvEventLogEditTable { margin-top:8px; }
+#InvEventLogEditTable td { padding:5px; height:34px; }
+.EventLogOddRow  td {  padding-left:2px; background-color:#f0f1fd;  }
+.EventLogEvenRow  td { padding-left:2px; background-color:#e6f1f4;  }
+
+.EventLogOddRow ul, .EventLogEvenRow ul { list-style-type:none; padding:0px; margin:0px; }
+.EventLogOddRow li, .EventLogEvenRow li { float:left; padding:0px; margin:0px;  }
+
+#EventLogEditTable ul { margin:0px; padding:0px; }
+#InvEventLogEditTable ul { margin:0px; padding:0px; }
+.swf_list_left { float:left;  overflow:hidden; display: inline }
+.swf_list_right { float:right; width:20px; padding-top:2px;  }
+.swf_list_right a { font-size: 0; display: block; height: 10px; width: 10px; background-image: url(cancelbutton.gif);
+	background-repeat: no-repeat; background-position: -10px 0px; float: right;}
+.swf_list_right a:hover{ background-position: 0px 0px; }
+
+.PageButtonDiv{padding:5px;}
+.PageButtonAreaEditTable {border-width:2px; padding:5px; width:50%; text-align:center;}
+.PageButtonAreaEdit {border-width:2px; padding:5px; text-align:center;}
+.PageButtonArea input { margin-left: 10px; margin-right:10px; }
+
+.LineStepButtom { display:none; }
+.LineStatusButtom { display:none; }
+
+/* Autocomplete: */
+.autocomplete-w1 { background:url(shadow.png) no-repeat bottom right; position:absolute; top:0px; left:0px; margin:8px 0 0 6px; /* IE6 fix: */ _background:none; _margin:0; _z-index: 8888; }
+.autocomplete { font-family: Arial; border:1px solid #999; background:#FFF; cursor:default; text-align:left; max-height:350px; overflow-x:scroll; margin:-6px 6px 6px -6px; /* IE6 specific: */ /*_height:350px;*/  _margin:0; _overflow-x:hidden; }
+.autocomplete .selected { background:#D0D0D0; }
+.autocomplete div { padding:2px 5px; white-space:nowrap; }
+.autocomplete strong { /*font-weight:normal;*/ color:#3399FF; }
+
+#TotalCapex,#TotalCapexPer,#TotalOpex,#TotalOpexPer {float:left;color:#FFFFFF}
+#DialogWarning {color:red; font-weight:bold;}
+
+*, body, td, th, input, select, textarea { font-family: Arial; font-size: 12px;}
+
+.button-standard{width:100px;}
+
+.notActive {
+	pointer-events: none;
+	cursor: no-drop;
+	color: inherit !important;
+}
+
+#prodCodeToggle, #srNumToggle {
+	text-decoration: none;
+	color: #0080FF;
+	cursor: pointer;
+}
+
+#ModelModeMessageDiv {
+    position: static !important;
+}

@@ -1,0 +1,50 @@
+/* File holder kavis yiu task (freeze cols) 2014-12-08 Done*/
+/* tables */
+table.tablesorter {
+	font-family:arial;
+	background-color: #CDCDCD;
+	margin:10px 0pt 15px;
+	font-size: 8pt;
+	width: 100%;
+	text-align: left;
+}
+table.fixTable {
+	font-family:arial;
+	background-color: #CDCDCD;
+	margin:0px;
+	font-size: 8pt;
+	text-align: left;
+}
+table.tablesorter thead tr th, table.tablesorter tfoot tr th, table.fixTable tr th {
+	background-color: #6699CC;
+	border: 1px solid #FFF;
+	font-size: 8pt;
+	padding: 4px;
+}
+table.tablesorter thead tr .header, table.fixTable tr .header {
+	background-image: url(bg.gif);
+	background-repeat: no-repeat;
+	background-position: center left;
+	padding-left: 14px;
+	cursor: pointer;
+}
+table.tablesorter tbody td, table.tablesorter tfoot td, table.fixTable td {
+	color: #3D3D3D;
+	padding: 4px;
+	background-color: #FFF;
+	vertical-align: top;
+}
+table.tablesorter tbody tr.odd td, table.fixTable tr.odd td {
+	background-color:#D5E5F4;
+}
+table.tablesorter thead tr .headerSortUp {
+	background-image: url(asc.gif);
+}
+table.tablesorter thead tr .headerSortDown {
+	background-image: url(desc.gif);
+}
+table.tablesorter thead tr .headerSortDown, table.tablesorter thead tr .headerSortUp {
+	background-color: #D5E5F4;
+	color: #000000;
+}
+#fixCorner th, #fixCorner td {background-color:#4679b1!important;}

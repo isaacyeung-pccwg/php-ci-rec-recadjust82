@@ -1,0 +1,10 @@
+{
+    "name": "insight/budget-request",
+    "description": "Budget Request",
+    "license": "proprietary",
+    "minimum-stability": "stable",
+  	"require": {
+	    "php": "8.2.12",
+    	"predis/predis": "^3.2"
+  	}
+}
